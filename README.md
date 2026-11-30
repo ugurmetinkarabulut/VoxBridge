@@ -65,17 +65,13 @@ dotnet run --project VoxBridge.csproj --no-restore
 - Bazı tanıma motorları serbest dikteyi (`DictationGrammar`) desteklemeyebilir. Böyle bir motor seçildiğinde uygulama hata mesajı gösterir.
 - Tanıma kalitesi seçilen dile, mikrofona ve ortam gürültüsüne bağlıdır.
 
-## Ekran görüntüleri
+## Ekran görüntüsü ve Windows doğrulaması
 
-Görüntüler fiziksel Windows bilgisayarındaki test sırasında alınacak.
+Windows 11 x64 üzerinde Debug derlemesi ve uygulama açılışı doğrulandı. Microsoft Tolga (Türkçe, Türkiye) ile örnek metni seslendirme işlemi tamamlandı. Uygulamanın seslendirme durumu ekranda görüldü.
 
-### 1. Metin seslendirme
+![Tamamlanan Türkçe seslendirme ve konuşma tanıma motoru durumu](docs/screenshots/tts.png)
 
-Seslendirme sırasında metin, seçili ses, hız ve **Seslendiriliyor…** durumu.
-
-### 2. Konuşmayı yazıya çevirme
-
-Dinleme sırasında seçili tanıma motoru, birden çok tanınan ifade ve **Mikrofon açık** durumu.
+Test bilgisayarında uygulamanın kullanabildiği bir konuşma tanıma motoru bulunmadı. Bu ortamda mikrofonla konuşma tanıma doğrulanamadı. Konuşma tanıma sonucu ve ikinci ekran görüntüsü uygun bir Windows motoru gerektirir.
 
 ## Proje belgeleri
 
